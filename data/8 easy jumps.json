@@ -1,0 +1,18 @@
+{
+    "id": 154232018,
+    "name": "8 easy jumps",
+    "author": "Elfikezz",
+    "creators": ["Elfikezz"],
+    "verifier": "Elfikezz",
+    "verification": "https://youtu.be/JUMnm5ib_rc",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Elfikezz",
+            "link": "https://youtu.be/JUMnm5ib_rc",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
